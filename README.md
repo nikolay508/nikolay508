@@ -5,10 +5,10 @@ I'm a founder and software developer based in Sofia, Bulgaria. I teach at SoftUn
 ## 💻 What I do
 
 - **Co-founder, Guidly** · May 2026–present
-- **Founder & CEO, Bulgar IT** · March 2026–present
-- **Lecturer, SoftUni AI** · March 2026–present. I teach students how to use AI tools and write prompts they can apply to their own work.
-
-My software development experience includes building and testing game backends at Dreamshot and developing features for Unimenty, a platform that connects high school students with university mentors.
+- **Founder & CEO, BulgarIT** · March 2026–present
+- **Lecturer, SoftUni** · May 2025–present.
+  
+My previous software development experience includes building and testing at ValchyAI & Dreamshot and before that as intern developing features for Unimenty
 
 ## 🎓 Education
 
