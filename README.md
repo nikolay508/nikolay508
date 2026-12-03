@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Nikolay Todorov 🇧🇬</h1>
+<h1 align="center">Hi, I'm Nikolay Todorov</h1>
 
 I'm a founder and software developer based in Sofia, Bulgaria. I teach at SoftUni AI and study Enterprise Technology Integration at Penn State.
 
