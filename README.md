@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Nikolay Todorov</h1>
 
-I'm a founder and software developer based in Sofia, Bulgaria. I teach at SoftUni AI and study Enterprise Technology Integration at Penn State.
+I'm a founder and software developer based in Sofia, Bulgaria. I teach at SoftUni and study Enterprise Technology Integration at Penn State.
 
 ## 💻 What I do
 
@@ -16,18 +16,7 @@ My software development experience includes building and testing game backends a
 - **Software University (SoftUni)** · Associate of Science in Computer Software Engineering, 2023–2025
 - **Second English Language School “Thomas Jefferson”** · Languages, 2019–2025
 
-## 🚀 Selected projects
-
-- [**Chatty**](https://github.com/nikolay508/MERN-Real-Time-Chat-App) · I built this real-time messaging app for my SoftUni exam with React and Node.js. Users can message each other, switch themes, and customize their profiles.
-- [**Guía Turística: Bulgaria**](https://github.com/nikolay508/Guia-turistica-Bulgaria) · A Spanish-language guide to Bulgaria’s history and culture that I created for my Spanish class.
-- [**NoteQuote**](https://github.com/nikolay508/NoteQuote) · A friend’s idea became this app for sharing notes, thoughts, and favorite quotes with friends.
-
 ## 🛠️ Technologies and tools
 
-- **Frontend** · JavaScript, TypeScript, React, Angular, HTML, CSS, Tailwind CSS
+- **Frontend** · JavaScript, TypeScript, React, NextJS, Tailwind CSS
 - **Backend and data** · Node.js, Express, MongoDB, PostgreSQL, Supabase
-- **Version control** · Git
-
-## 🏋️ Outside of work
-
-I enjoy calisthenics, football, basketball, chess, reading, and volunteering.
